@@ -17,8 +17,7 @@ sensor data into a working vehicle function, and proving that it works.
 | Project | What it is | Tech |
 |---|---|---|
 | [**Adaptive Headlights**](https://github.com/mohamed-elhamzawey/Adaptive_Headlights) | Camera-based glare-free high beam: detects vehicles and switches off matrix-LED slots. Team project – my part: software & systems engineering (requirements, architecture, tests, CI). | Python, YOLOv7-tiny, ONNX Runtime, OpenCV, Raspberry Pi 4, MAX7219/SPI, pytest |
-| **Occupant Monitoring System** *(M.Sc. project, repo coming soon)* | In-cabin posture detection, weight estimation and occupant classification. I built the evaluation pipeline: ground-truth annotation tool, multi-video evaluation, precision/recall analysis with masked evaluation. | Python, MediaPipe, OpenCV |
-| **Sensor Fusion** *(M.Sc. project, repo coming soon)* | Fusing multiple vehicle sensors into one consistent environment estimate. | – |
+| [**In-Cabin Occupant Monitoring**](https://github.com/mohamed-elhamzawey/in-cabin-occupant-monitoring) | M.Sc. team project (THI): driver posture detection, camera-based weight estimation and camera + seat load-cell sensor fusion. My part: the evaluation framework – ground-truth annotation tool, multi-video evaluation with raw vs. masked scoring (recall 0.87, masked precision 0.59 / F1 0.71 on 10 videos, 20k frames) – and contributions to the sensor fusion. | Python, pandas, YOLO11-pose, MediaPipe, OpenCV, pytest |
 
 ### 🛠️ Skills
 
