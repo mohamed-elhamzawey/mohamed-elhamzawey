@@ -4,7 +4,8 @@
 B.Sc. Mechatronics Engineering (GPA 1.7)
 
 I work where **perception, embedded systems and validation** meet: getting camera and
-sensor data into a working vehicle function, and proving that it works.
+sensor data into a working vehicle function, and proving that it works. I am also interested in
+**electrified powertrains and energy management**.
 
 🔎 **Looking for:** Master's thesis, internship or Werkstudent position in
 **ADAS / perception, sensor fusion, test & validation or systems engineering**
@@ -18,6 +19,7 @@ sensor data into a working vehicle function, and proving that it works.
 |---|---|---|
 | [**Adaptive Headlights**](https://github.com/mohamed-elhamzawey/Adaptive_Headlights) | Camera-based glare-free high beam: detects vehicles and switches off matrix-LED slots. Team project – my part: software & systems engineering (requirements, architecture, tests, CI). | Python, YOLOv7-tiny, ONNX Runtime, OpenCV, Raspberry Pi 4, MAX7219/SPI, pytest |
 | [**In-Cabin Occupant Monitoring**](https://github.com/mohamed-elhamzawey/in-cabin-occupant-monitoring) | M.Sc. team project (THI): driver posture detection, camera-based weight estimation and camera + seat load-cell sensor fusion. My part: the evaluation framework – ground-truth annotation tool, multi-video evaluation with raw vs. masked scoring (recall 0.87, masked precision 0.59 / F1 0.71 on 10 videos, 20k frames) – and contributions to the sensor fusion. | Python, pandas, YOLO11-pose, MediaPipe, OpenCV, pytest |
+| [**EV Energy Management Strategies**](https://github.com/mohamed-elhamzawey/ev-energy-management-strategies) | My review paper on EV/HEV energy management, backed by my own simulation: rule-based, fuzzy logic, ECMS, adaptive ECMS, Dynamic Programming and Q-learning compared on the NEDC. Adaptive ECMS came within 1.4 % of the DP optimum without knowing the route; rule-based used ~11 % more fuel. | Python, NumPy, optimal control, fuzzy logic, reinforcement learning |
 
 ### 🛠️ Skills
 
@@ -25,6 +27,7 @@ sensor data into a working vehicle function, and proving that it works.
 - **Embedded:** Raspberry Pi, SPI peripherals, camera integration
 - **Test & validation:** requirement-based testing, evaluation metrics (precision, recall), test automation (pytest, GitHub Actions)
 - **Systems engineering:** requirements, architecture, traceability
+- **Powertrain & control:** EV/HEV energy management, optimal control (DP, ECMS), fuzzy logic, reinforcement learning
 - **Tools:** Python, OpenCV, Git, Linux, LaTeX
 
 ### 📫 Contact
